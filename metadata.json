@@ -1,0 +1,6 @@
+{
+  "name": "Roblox Nurse K3 — Risiko & Hazard dalam Asuhan Keperawatan",
+  "description": "Aplikasi pembelajaran interaktif dan kuis 50 soal K3 Keperawatan bertema Roblox Obby untuk mahasiswa keperawatan Institut Kesehatan Rajawali Bandung, siap deploy ke Google Apps Script dan Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
